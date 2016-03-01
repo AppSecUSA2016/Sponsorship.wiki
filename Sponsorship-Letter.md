@@ -16,4 +16,4 @@ OWASP DC                                OWASP Northern Virginia
 Rinaldi Rampen                          Michael McCabe
 Bryan Batty                             Abdullah Munawar
 Andrew Weidenhamer                      Akshay Sivananda
-Craig Arendt
+Craig Arendt                            Patrick Cooley
